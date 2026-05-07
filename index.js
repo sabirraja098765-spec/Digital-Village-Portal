@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 const path = require("path");
-const port = 8080;
+const port = process.env.PORT || 8080;
 
 app.set("view engine", "ejs");     //express ko bata rhe hai ki EJS file use hoga
 app.set("views", path.join(__dirname, "views"));   //views folder ka path set krte hai
